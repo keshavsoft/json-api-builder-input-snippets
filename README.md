@@ -9,11 +9,13 @@ Pure, versioned ESTree AST splice snippets (`import`, `mount`) for KeshavSoft JS
 - **Issues:** https://github.com/keshavsoft/json-api-builder-input-snippets/issues
 - **GitHub Pages:** https://keshavsoft.github.io/json-api-builder-input-snippets/
 - **Monaco Studio:** https://keshavsoft.github.io/json-api-builder-input-snippets/monaco/
-  - **v1 (Latest):** https://keshavsoft.github.io/json-api-builder-input-snippets/monaco/v1/
-    - [Complete JSON (JSONPath)](https://keshavsoft.github.io/json-api-builder-input-snippets/monaco/v1/json/)
-    - [`app` snippets](https://keshavsoft.github.io/json-api-builder-input-snippets/monaco/v1/app/) (`import`, `mount`)
-    - [`routes` snippets](https://keshavsoft.github.io/json-api-builder-input-snippets/monaco/v1/routes/) (`import`, `mount`)
-    - [`end-points` snippets](https://keshavsoft.github.io/json-api-builder-input-snippets/monaco/v1/end-points/) (`import`, `mount`)
+  - **v2 (Latest):** https://keshavsoft.github.io/json-api-builder-input-snippets/monaco/v2/
+    - [Complete JSON (JSONPath)](https://keshavsoft.github.io/json-api-builder-input-snippets/monaco/v2/json/)
+    - [`app` snippets](https://keshavsoft.github.io/json-api-builder-input-snippets/monaco/v2/app/) (`sendInput`, `simple`)
+    - [`routes` snippets](https://keshavsoft.github.io/json-api-builder-input-snippets/monaco/v2/routes/) (`sendInput`, `simple`)
+    - [`end-points` snippets](https://keshavsoft.github.io/json-api-builder-input-snippets/monaco/v2/end-points/) (`sendInput`)
+  - **v1:** https://keshavsoft.github.io/json-api-builder-input-snippets/monaco/v1/
+- **JSON Bundle (`v2`):** https://keshavsoft.github.io/json-api-builder-input-snippets/json/v2/index.json
 - **JSON Bundle (`v1`):** https://keshavsoft.github.io/json-api-builder-input-snippets/json/v1/index.json
 - **Companion Templates Repo:** https://github.com/keshavsoft/json-api-builder-input-templates
 
