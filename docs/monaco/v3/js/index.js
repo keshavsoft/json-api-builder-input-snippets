@@ -2,7 +2,7 @@ import editors from "./editors/index.js";
 import addListeners from "./addListeners/index.js";
 import actions from "./addListeners/actions.js";
 
-import snippetsJson from 'https://keshavsoft.github.io/json-api-builder-input-snippets/json/v2/index.json' with {type: 'json'};
+import snippetsJson from 'https://keshavsoft.github.io/json-api-builder-input-snippets/json/v3/index.json' with {type: 'json'};
 
 const start = async () => {
     const editorApi = await editors({ indexJson: snippetsJson });
